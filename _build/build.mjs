@@ -19,8 +19,8 @@ const INDEX = !/github\.io/.test(process.argv[2] || 'https://turbo1507.github.io
 const OG_W = 1200, OG_H = 630; // размер hero.jpg для превью ссылок
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = (process.argv[2] || 'https://turbo1507.github.io/nuanu-city/').replace(/\/?$/, '/');
-const TITLE = 'Nuanu: a city of the future by the ocean in Bali';
-const DESC = 'Nuanu is a cultural cluster on Bali’s west coast. Explore UNIT. projects in Nuanu: Black Sands Oasis villas, UNIT. Space City retreat and direct rentals on unit.now.';
+const TITLE = 'Nuanu by the ocean: a cultural district on Bali’s west coast';
+const DESC = 'Nuanu is a cultural district on Bali’s west coast. Explore UNIT. projects in Nuanu: Black Sands Oasis villas, UNIT. Space City retreat and direct rentals on unit.now.';
 const V = Date.now().toString(36);
 const url = l => SITE + (l === 'en' ? '' : l + '/');
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
